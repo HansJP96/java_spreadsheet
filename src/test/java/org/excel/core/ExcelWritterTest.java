@@ -355,6 +355,11 @@ public class ExcelWritterTest {
                     assertEquals(TEST_PHONE_1, resultSheetData.get(1).get(TELEFONO));
                 }
             }
+
+            @Nested
+            class ObjectDataModification {
+
+            }
         }
     }
 }
