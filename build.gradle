@@ -2,18 +2,16 @@ plugins {
     id 'java'
 }
 
-group 'org.excel'
+group 'org.excelflow'
 version '1.0-SNAPSHOT'
+
+sourceCompatibility = JavaVersion.VERSION_18
+targetCompatibility = JavaVersion.VERSION_18
 
 repositories {
     mavenCentral()
 }
 
-ext{
-    serenityVersion = '3.2.0'
-    serenityCucumberVersion = '3.2.0'
-    cucumberVersion = '7.2.3'
-}
 
 dependencies {
     // https://mvnrepository.com/artifact/org.projectlombok/lombok
