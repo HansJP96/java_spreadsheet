@@ -36,6 +36,7 @@ import java.lang.annotation.Target;
  *
  * @see org.excelflow.core.ExcelReader
  * @see org.excelflow.core.ExcelWriter
+ * @author Hansee Jimenez Perez
  */
 @Target(ElementType.FIELD)
 @Retention(RetentionPolicy.RUNTIME)

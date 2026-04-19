@@ -1,5 +1,7 @@
 # ExcelFlow - AI Agent Context
 
+**Author:** Hansee Jimenez Perez
+
 ## 1. System Overview
 Java 18 library built on Apache POI for reading and writing `.xlsx` files. Maps Excel rows to/from POJOs via the `@ExcelMapper` annotation. Package root: `org.excelflow`.
 

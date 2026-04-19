@@ -35,6 +35,7 @@ import java.util.Map;
  *
  * @see ExcelProcessorFactory
  * @see RowMapper
+ * @author Hansee Jimenez Perez
  */
 public class ExcelWriter extends ExcelProcessor {
 

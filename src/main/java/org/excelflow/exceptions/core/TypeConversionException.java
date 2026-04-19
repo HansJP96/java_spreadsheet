@@ -9,6 +9,8 @@ import org.excelflow.exceptions.ExcelException;
  * {@link org.excelflow.core.mapper.TypeConverter} implementations.
  * It is typically caught by {@link org.excelflow.core.mapper.DefaultRowMapper}
  * and wrapped in a {@link FieldConversionException}.
+ *
+ * @author Hansee Jimenez Perez
  */
 public class TypeConversionException extends ExcelException {
 

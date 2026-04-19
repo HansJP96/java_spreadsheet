@@ -5,6 +5,8 @@ import org.excelflow.exceptions.ExcelException;
 /**
  * Thrown when an error occurs related to sheet structure, such as
  * missing headers, empty rows, or column validation failures.
+ *
+ * @author Hansee Jimenez Perez
  */
 public class SheetException extends ExcelException {
 

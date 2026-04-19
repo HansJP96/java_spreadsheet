@@ -18,6 +18,7 @@ import java.util.stream.Collectors;
  *
  * @see FieldConversionException
  * @see org.excelflow.core.mapper.DefaultRowMapper
+ * @author Hansee Jimenez Perez
  */
 public class RowMappingException extends ExcelException {
 

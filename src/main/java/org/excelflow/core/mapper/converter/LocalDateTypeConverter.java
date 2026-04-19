@@ -16,6 +16,8 @@ import java.time.format.DateTimeParseException;
  * a {@link TypeConversionException} is thrown at conversion time.
  *
  * <p>Returns {@code null} for {@code null} or blank values.
+ *
+ * @author Hansee Jimenez Perez
  */
 public class LocalDateTypeConverter implements TypeConverter<LocalDate> {
 

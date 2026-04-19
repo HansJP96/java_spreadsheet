@@ -5,6 +5,8 @@ import org.excelflow.exceptions.ExcelException;
 /**
  * Thrown when an error occurs during reflection-based operations
  * on model instances, such as creating, reading, or writing field values.
+ *
+ * @author Hansee Jimenez Perez
  */
 public class ExcelInstanceException extends ExcelException {
 

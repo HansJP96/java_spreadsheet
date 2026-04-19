@@ -31,6 +31,7 @@ import static org.apache.commons.lang3.StringUtils.EMPTY;
  * @see ExcelWriter
  * @see ExcelProcessorFactory
  * @see RowMapper
+ * @author Hansee Jimenez Perez
  */
 public abstract class ExcelProcessor {
 

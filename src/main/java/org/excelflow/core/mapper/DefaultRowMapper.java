@@ -32,6 +32,7 @@ import java.util.*;
  * @see RowMapper
  * @see TypeConverter
  * @see TypeConverterRegistry
+ * @author Hansee Jimenez Perez
  */
 public class DefaultRowMapper implements RowMapper {
 

@@ -10,6 +10,8 @@ import java.util.ResourceBundle;
 /**
  * Utility class for resolving user-facing messages from
  * the {@code messages.properties} resource bundle.
+ *
+ * @author Hansee Jimenez Perez
  */
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public class MessageUtils {

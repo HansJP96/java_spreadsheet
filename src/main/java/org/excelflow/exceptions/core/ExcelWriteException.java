@@ -4,6 +4,8 @@ import org.excelflow.exceptions.ExcelException;
 
 /**
  * Thrown when an error occurs while saving changes to an Excel file.
+ *
+ * @author Hansee Jimenez Perez
  */
 public class ExcelWriteException extends ExcelException {
 

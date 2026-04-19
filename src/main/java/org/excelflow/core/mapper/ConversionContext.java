@@ -16,6 +16,7 @@ import java.lang.reflect.Type;
  * @param fieldName   the name of the Java field being populated (used in error messages)
  * @param format      the optional format pattern from {@code @ExcelMapper(format = "...")}
  * @param separator   the separator from {@code @ExcelMapper(separator = "...")}, defaults to ","
+ * @author Hansee Jimenez Perez
  */
 public record ConversionContext(
         String rawValue,

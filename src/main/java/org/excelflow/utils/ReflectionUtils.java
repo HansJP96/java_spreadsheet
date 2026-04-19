@@ -14,6 +14,8 @@ import java.lang.reflect.InvocationTargetException;
  *
  * <p>Uses {@link MethodHandles} for efficient field access,
  * supporting both reading and writing of private fields.
+ *
+ * @author Hansee Jimenez Perez
  */
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public class ReflectionUtils {

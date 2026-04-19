@@ -7,6 +7,8 @@ import org.excelflow.utils.MessageUtils;
  *
  * <p>All messages are resolved through {@link MessageUtils} using keys
  * defined in {@code messages.properties}.
+ *
+ * @author Hansee Jimenez Perez
  */
 public class ExcelException extends RuntimeException {
 

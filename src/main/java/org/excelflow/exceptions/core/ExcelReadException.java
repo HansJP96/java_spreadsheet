@@ -4,6 +4,8 @@ import org.excelflow.exceptions.ExcelException;
 
 /**
  * Thrown when an error occurs while reading an Excel file or accessing a sheet.
+ *
+ * @author Hansee Jimenez Perez
  */
 public class ExcelReadException extends ExcelException {
 

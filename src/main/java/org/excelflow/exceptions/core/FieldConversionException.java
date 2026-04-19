@@ -11,6 +11,7 @@ import org.excelflow.exceptions.ExcelException;
  *
  * @see RowMappingException
  * @see TypeConversionException
+ * @author Hansee Jimenez Perez
  */
 public class FieldConversionException extends ExcelException {
 

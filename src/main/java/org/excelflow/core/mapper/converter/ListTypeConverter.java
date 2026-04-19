@@ -25,6 +25,7 @@ import java.util.stream.Collectors;
  * a single attempt.
  *
  * @see TypeConverterRegistry
+ * @author Hansee Jimenez Perez
  */
 public class ListTypeConverter implements TypeConverter<List<?>> {
 

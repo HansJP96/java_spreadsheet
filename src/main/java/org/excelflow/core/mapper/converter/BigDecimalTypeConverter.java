@@ -17,6 +17,8 @@ import java.text.ParseException;
  * Otherwise, the value is parsed directly via {@link BigDecimal#BigDecimal(String)}.
  *
  * <p>Returns {@code null} for {@code null} or blank values.
+ *
+ * @author Hansee Jimenez Perez
  */
 public class BigDecimalTypeConverter implements TypeConverter<BigDecimal> {
 

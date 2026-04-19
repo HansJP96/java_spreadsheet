@@ -15,6 +15,7 @@ package org.excelflow.core.mapper;
  * @see TypeConverterRegistry
  * @see ConversionContext
  * @see DefaultRowMapper
+ * @author Hansee Jimenez Perez
  */
 public interface TypeConverter<T> {
 

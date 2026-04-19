@@ -16,6 +16,7 @@ import java.util.Map;
  *
  * @see DefaultRowMapper
  * @see org.excelflow.core.ExcelProcessor
+ * @author Hansee Jimenez Perez
  */
 public interface RowMapper {
 

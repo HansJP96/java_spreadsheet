@@ -10,6 +10,8 @@ import org.excelflow.exceptions.core.TypeConversionException;
  * <p>Accepts case-insensitive {@code "true"} / {@code "false"} values.
  * Returns {@code null} for {@code null} or blank values.
  * Throws {@link TypeConversionException} for any other value.
+ *
+ * @author Hansee Jimenez Perez
  */
 public class BooleanTypeConverter implements TypeConverter<Boolean> {
 

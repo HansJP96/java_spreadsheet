@@ -2,6 +2,10 @@
 
 A high-level Java framework built on top of [Apache POI](https://poi.apache.org/) for reading and writing `.xlsx` Excel files. ExcelFlow simplifies mapping Excel rows to Java objects using annotations, making it easy to integrate spreadsheet operations into any Java project.
 
+## Author
+
+**Hansee Jimenez Perez**
+
 ## Features
 
 - **Read Excel data** as `List<Map<String, String>>` or mapped directly to POJOs.

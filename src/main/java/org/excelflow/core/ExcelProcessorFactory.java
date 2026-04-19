@@ -41,6 +41,7 @@ import java.util.List;
  * @see RowMapper
  * @see DefaultRowMapper
  * @see TypeConverterRegistry
+ * @author Hansee Jimenez Perez
  */
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public class ExcelProcessorFactory {

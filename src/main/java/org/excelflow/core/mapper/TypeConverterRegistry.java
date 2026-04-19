@@ -19,6 +19,7 @@ import java.util.Set;
  *
  * @see TypeConverter
  * @see DefaultRowMapper
+ * @author Hansee Jimenez Perez
  */
 public class TypeConverterRegistry {
 

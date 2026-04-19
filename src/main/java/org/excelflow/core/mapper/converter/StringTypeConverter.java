@@ -7,6 +7,8 @@ import org.excelflow.core.mapper.TypeConverter;
  * {@link TypeConverter} for {@link String} fields.
  *
  * <p>Pass-through implementation: returns the raw cell value as-is.
+ *
+ * @author Hansee Jimenez Perez
  */
 public class StringTypeConverter implements TypeConverter<String> {
 

@@ -4,6 +4,7 @@ plugins {
 
 group 'org.excelflow'
 version '1.0-SNAPSHOT'
+description 'A high-level Java framework for reading and writing Excel files with POJO mapping'
 
 sourceCompatibility = JavaVersion.VERSION_18
 targetCompatibility = JavaVersion.VERSION_18

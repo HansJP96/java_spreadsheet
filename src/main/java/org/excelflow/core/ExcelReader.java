@@ -22,6 +22,7 @@ import java.util.List;
  *
  * @see ExcelProcessorFactory
  * @see RowMapper
+ * @author Hansee Jimenez Perez
  */
 public class ExcelReader extends ExcelProcessor {
 
